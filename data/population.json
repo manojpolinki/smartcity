@@ -1,0 +1,24 @@
+{
+    "historical_data": [
+        {"year": 2019, "population": 850000, "growth_rate": 2.5},
+        {"year": 2020, "population": 875000, "growth_rate": 2.9},
+        {"year": 2021, "population": 902000, "growth_rate": 3.1},
+        {"year": 2022, "population": 928000, "growth_rate": 2.9},
+        {"year": 2023, "population": 955000, "growth_rate": 2.9},
+        {"year": 2024, "population": 982000, "growth_rate": 2.8}
+    ],
+    "projections": [
+        {"year": 2025, "population": 1010000},
+        {"year": 2030, "population": 1150000}
+    ],
+    "demographics": {
+        "age_groups": {
+            "0-18": 22.5,
+            "19-35": 28.3,
+            "36-50": 24.7,
+            "51-65": 15.2,
+            "65+": 9.3
+        },
+        "gender_ratio": 48.5
+    }
+}

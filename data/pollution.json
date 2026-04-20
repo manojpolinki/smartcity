@@ -1,0 +1,11 @@
+{
+    "timestamp": "2024-01-15T14:30:00Z",
+    "stations": [
+        {"location": "City Center", "aqi": 78, "pm25": 35, "pm10": 52, "no2": 28},
+        {"location": "Industrial Area", "aqi": 95, "pm25": 48, "pm10": 68, "no2": 42},
+        {"location": "Residential Zone", "aqi": 65, "pm25": 28, "pm10": 42, "no2": 22},
+        {"location": "Park Area", "aqi": 52, "pm25": 22, "pm10": 35, "no2": 18}
+    ],
+    "average_aqi": 72.5,
+    "air_quality_status": "Moderate"
+}

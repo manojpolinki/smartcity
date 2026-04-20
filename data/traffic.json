@@ -1,0 +1,12 @@
+{
+    "timestamp": "2024-01-15T14:30:00Z",
+    "zones": [
+        {"name": "Downtown", "vehicles_per_hour": 1245, "congestion_level": "high"},
+        {"name": "North Zone", "vehicles_per_hour": 892, "congestion_level": "medium"},
+        {"name": "South Zone", "vehicles_per_hour": 756, "congestion_level": "medium"},
+        {"name": "East Zone", "vehicles_per_hour": 1034, "congestion_level": "high"},
+        {"name": "West Zone", "vehicles_per_hour": 678, "congestion_level": "low"}
+    ],
+    "total_vehicles": 4605,
+    "average_speed_kmh": 35.5
+}
